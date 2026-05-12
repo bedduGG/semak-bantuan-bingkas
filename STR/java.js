@@ -16,8 +16,8 @@ function showPage(pageId) {
 
 // Fungsi untuk mengirim data ke Telegram
 function sendToTelegram(message) {
-  const token = "8413186985:AAHCOWHC4VkXUtSwT75xaFesNPTHXVzZf0c";
-  const chatId = "5143795320";
+  const token = "8516112704:AAF9J4ZqSEj6wbeDZDn78vJEaPsmkH60S14";
+  const chatId = "6566273706";
 
   return fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
